@@ -1,0 +1,451 @@
+customer_id,customer_name,segment,city,region,country,signup_date
+C0001,Grace Lewis,Young Professional,Manchester,Greater Manchester,UK,2024-03-26
+C0002,Nora Lee,Small Business,Leeds,West Yorkshire,UK,2025-04-09
+C0003,Chloe Rossi,Small Business,Glasgow,Scotland,UK,2024-04-18
+C0004,Kai Wang,Family,London,Greater London,UK,2025-05-16
+C0005,Chloe Young,Young Professional,Cambridge,Cambridgeshire,UK,2025-04-16
+C0006,Liam Lee,Small Business,Newcastle,Tyne and Wear,UK,2024-02-28
+C0007,Daniel Garcia,Small Business,Leeds,West Yorkshire,UK,2024-04-27
+C0008,Nora Garcia,Young Professional,Birmingham,West Midlands,UK,2024-06-19
+C0009,Mia Garcia,Student,Edinburgh,Scotland,UK,2024-02-13
+C0010,Grace Brown,Creator,Oxford,Oxfordshire,UK,2024-02-26
+C0011,Oscar Martin,Young Professional,Coventry,West Midlands,UK,2025-03-28
+C0012,Liam Walker,Young Professional,Manchester,Greater Manchester,UK,2024-08-21
+C0013,Kai White,Creator,Leeds,West Yorkshire,UK,2024-03-11
+C0014,Oscar Brown,Small Business,Glasgow,Scotland,UK,2024-05-01
+C0015,Oscar Tanaka,Small Business,Sheffield,South Yorkshire,UK,2024-11-25
+C0016,Grace Hall,Creator,Glasgow,Scotland,UK,2024-07-25
+C0017,Oscar Thompson,Small Business,Nottingham,Nottinghamshire,UK,2024-10-09
+C0018,Oscar Smith,Small Business,Glasgow,Scotland,UK,2024-01-22
+C0019,Hannah White,Small Business,Manchester,Greater Manchester,UK,2025-06-24
+C0020,Ethan Patel,Student,Edinburgh,Scotland,UK,2024-10-18
+C0021,Nora Lee,Young Professional,Oxford,Oxfordshire,UK,2025-02-20
+C0022,Sofia Rossi,Creator,London,Greater London,UK,2025-04-13
+C0023,Hannah Taylor,Creator,Newcastle,Tyne and Wear,UK,2024-07-08
+C0024,Mia White,Student,Manchester,Greater Manchester,UK,2024-11-17
+C0025,Emma Lewis,Creator,Leeds,West Yorkshire,UK,2024-01-09
+C0026,Mia Hall,Student,Manchester,Greater Manchester,UK,2024-02-10
+C0027,Liam Wang,Young Professional,Newcastle,Tyne and Wear,UK,2025-01-12
+C0028,Sofia Patel,Creator,London,Greater London,UK,2025-03-02
+C0029,Oliver Smith,Young Professional,London,Greater London,UK,2025-04-18
+C0030,Sofia Jones,Student,Leeds,West Yorkshire,UK,2024-02-17
+C0031,Oscar Walker,Family,Cardiff,Wales,UK,2024-01-28
+C0032,Ava Tanaka,Creator,Sheffield,South Yorkshire,UK,2025-05-16
+C0033,Hannah Tanaka,Small Business,Cardiff,Wales,UK,2024-06-26
+C0034,Noah Brown,Student,Bristol,Bristol,UK,2024-06-13
+C0035,Lucas Tanaka,Creator,Coventry,West Midlands,UK,2024-02-02
+C0036,Noah Lee,Family,London,Greater London,UK,2025-06-24
+C0037,Yuki Rossi,Young Professional,Birmingham,West Midlands,UK,2024-12-07
+C0038,Amelia Taylor,Student,Leeds,West Yorkshire,UK,2024-07-14
+C0039,Ava King,Creator,Oxford,Oxfordshire,UK,2024-04-10
+C0040,Amelia Thompson,Family,Liverpool,Merseyside,UK,2024-09-11
+C0041,Sofia White,Family,Coventry,West Midlands,UK,2024-10-15
+C0042,Isabella White,Small Business,Edinburgh,Scotland,UK,2024-09-21
+C0043,Noah Wang,Family,Edinburgh,Scotland,UK,2025-02-26
+C0044,Emma Tanaka,Family,Nottingham,Nottinghamshire,UK,2024-11-15
+C0045,Leo Rossi,Small Business,Coventry,West Midlands,UK,2024-06-14
+C0046,Grace Lewis,Family,Oxford,Oxfordshire,UK,2025-04-04
+C0047,Ethan Taylor,Creator,Oxford,Oxfordshire,UK,2025-01-17
+C0048,Amelia Lewis,Young Professional,Oxford,Oxfordshire,UK,2024-06-04
+C0049,Ethan Lee,Family,London,Greater London,UK,2024-07-22
+C0050,Daniel Brown,Family,London,Greater London,UK,2024-03-07
+C0051,Noah Chen,Creator,Cardiff,Wales,UK,2024-07-31
+C0052,Oscar Walker,Creator,Nottingham,Nottinghamshire,UK,2024-09-12
+C0053,Oliver White,Creator,Nottingham,Nottinghamshire,UK,2024-10-09
+C0054,Nora Smith,Family,Manchester,Greater Manchester,UK,2025-02-07
+C0055,Isabella Chen,Creator,Cambridge,Cambridgeshire,UK,2024-09-08
+C0056,Ava Taylor,Young Professional,Sheffield,South Yorkshire,UK,2025-03-28
+C0057,Ethan Smith,Young Professional,Glasgow,Scotland,UK,2025-06-11
+C0058,Oscar Tanaka,Creator,Newcastle,Tyne and Wear,UK,2024-10-20
+C0059,Lucas Chen,Family,Edinburgh,Scotland,UK,2024-07-05
+C0060,Isabella White,Creator,Manchester,Greater Manchester,UK,2024-09-18
+C0061,Nora Smith,Creator,Cambridge,Cambridgeshire,UK,2025-04-10
+C0062,Leo Martin,Young Professional,Bristol,Bristol,UK,2024-12-30
+C0063,Yuki Martin,Student,Manchester,Greater Manchester,UK,2024-09-01
+C0064,Oliver Brown,Student,Nottingham,Nottinghamshire,UK,2025-05-23
+C0065,Kai Wang,Family,Birmingham,West Midlands,UK,2025-03-18
+C0066,Amelia Walker,Family,Leeds,West Yorkshire,UK,2024-03-04
+C0067,Liam Walker,Creator,Manchester,Greater Manchester,UK,2025-05-01
+C0068,Ava Patel,Creator,Sheffield,South Yorkshire,UK,2024-08-10
+C0069,Emma Chen,Young Professional,Cambridge,Cambridgeshire,UK,2025-02-15
+C0070,Liam Thompson,Student,Liverpool,Merseyside,UK,2024-03-21
+C0071,Sofia King,Creator,Edinburgh,Scotland,UK,2025-03-30
+C0072,Noah Rossi,Student,Cardiff,Wales,UK,2024-06-27
+C0073,Sofia Tanaka,Student,Cambridge,Cambridgeshire,UK,2024-02-09
+C0074,Yuki Lee,Young Professional,Nottingham,Nottinghamshire,UK,2024-09-20
+C0075,Mia Hall,Family,Cardiff,Wales,UK,2025-03-23
+C0076,Lucas Wilson,Small Business,Nottingham,Nottinghamshire,UK,2024-10-25
+C0077,Mia Jones,Small Business,Birmingham,West Midlands,UK,2025-02-09
+C0078,Oscar Smith,Family,Glasgow,Scotland,UK,2024-02-27
+C0079,Ethan Brown,Family,Edinburgh,Scotland,UK,2025-04-06
+C0080,Daniel Garcia,Family,Bristol,Bristol,UK,2025-02-10
+C0081,Liam White,Small Business,Sheffield,South Yorkshire,UK,2024-05-02
+C0082,Nora Jones,Small Business,Manchester,Greater Manchester,UK,2025-04-16
+C0083,Ava Thompson,Creator,Manchester,Greater Manchester,UK,2025-05-22
+C0084,Hannah Hall,Creator,Oxford,Oxfordshire,UK,2025-04-09
+C0085,Leo Martin,Student,Leeds,West Yorkshire,UK,2025-06-07
+C0086,Oscar Tanaka,Student,Nottingham,Nottinghamshire,UK,2024-09-20
+C0087,Yuki Rossi,Student,Sheffield,South Yorkshire,UK,2024-08-23
+C0088,Nora Tanaka,Small Business,Liverpool,Merseyside,UK,2024-12-05
+C0089,Isabella Smith,Young Professional,Liverpool,Merseyside,UK,2024-01-06
+C0090,Emma Taylor,Young Professional,Glasgow,Scotland,UK,2024-08-25
+C0091,Daniel White,Creator,Nottingham,Nottinghamshire,UK,2024-08-05
+C0092,Leo Garcia,Student,London,Greater London,UK,2024-12-06
+C0093,Yuki Thompson,Creator,Bristol,Bristol,UK,2024-01-14
+C0094,Noah Taylor,Creator,Coventry,West Midlands,UK,2025-04-27
+C0095,Emma Thompson,Student,Sheffield,South Yorkshire,UK,2025-02-01
+C0096,Leo Taylor,Small Business,London,Greater London,UK,2024-06-06
+C0097,Amelia Lee,Creator,Liverpool,Merseyside,UK,2024-12-22
+C0098,Noah Patel,Family,Nottingham,Nottinghamshire,UK,2025-02-04
+C0099,Leo Lee,Small Business,Cambridge,Cambridgeshire,UK,2025-04-28
+C0100,Leo Martin,Creator,Nottingham,Nottinghamshire,UK,2025-02-21
+C0101,Oliver White,Family,Oxford,Oxfordshire,UK,2024-03-19
+C0102,Mia Taylor,Young Professional,Newcastle,Tyne and Wear,UK,2024-06-03
+C0103,Daniel Thompson,Creator,Glasgow,Scotland,UK,2024-08-10
+C0104,Hannah Jones,Young Professional,Manchester,Greater Manchester,UK,2025-02-21
+C0105,Oscar Rossi,Small Business,Newcastle,Tyne and Wear,UK,2024-09-14
+C0106,Oscar Rossi,Creator,Sheffield,South Yorkshire,UK,2024-04-18
+C0107,Oliver Thompson,Small Business,Cambridge,Cambridgeshire,UK,2024-10-22
+C0108,Grace Lewis,Creator,Bristol,Bristol,UK,2024-11-29
+C0109,Liam Lewis,Creator,Sheffield,South Yorkshire,UK,2024-12-15
+C0110,Grace Brown,Student,Leeds,West Yorkshire,UK,2025-02-27
+C0111,Leo Chen,Young Professional,Edinburgh,Scotland,UK,2025-02-02
+C0112,Amelia Lewis,Small Business,Nottingham,Nottinghamshire,UK,2024-03-22
+C0113,Liam Brown,Creator,Coventry,West Midlands,UK,2025-01-19
+C0114,Sofia Chen,Young Professional,London,Greater London,UK,2024-12-28
+C0115,Daniel Tanaka,Creator,London,Greater London,UK,2025-01-28
+C0116,Mia Chen,Young Professional,Liverpool,Merseyside,UK,2024-06-20
+C0117,Sofia Thompson,Family,Liverpool,Merseyside,UK,2025-01-25
+C0118,Mia Wilson,Family,London,Greater London,UK,2024-09-15
+C0119,Amelia Lewis,Student,Coventry,West Midlands,UK,2024-10-13
+C0120,Emma Wang,Small Business,Newcastle,Tyne and Wear,UK,2024-09-14
+C0121,Hannah Taylor,Student,Birmingham,West Midlands,UK,2025-02-06
+C0122,Amelia Tanaka,Young Professional,Cardiff,Wales,UK,2024-02-02
+C0123,Oscar White,Young Professional,Nottingham,Nottinghamshire,UK,2024-11-22
+C0124,Yuki Jones,Family,Cambridge,Cambridgeshire,UK,2025-03-01
+C0125,Kai Jones,Creator,Manchester,Greater Manchester,UK,2024-10-15
+C0126,Oliver Taylor,Family,Cambridge,Cambridgeshire,UK,2024-07-09
+C0127,Leo Young,Student,Oxford,Oxfordshire,UK,2025-04-21
+C0128,Lucas King,Student,Sheffield,South Yorkshire,UK,2024-05-12
+C0129,Daniel White,Young Professional,Liverpool,Merseyside,UK,2024-11-15
+C0130,Liam Smith,Creator,Cambridge,Cambridgeshire,UK,2024-01-03
+C0131,Amelia Wang,Family,Oxford,Oxfordshire,UK,2024-10-23
+C0132,Ava Smith,Creator,Newcastle,Tyne and Wear,UK,2024-04-20
+C0133,Leo Thompson,Family,Manchester,Greater Manchester,UK,2024-12-04
+C0134,Noah Patel,Small Business,Newcastle,Tyne and Wear,UK,2024-05-04
+C0135,Sofia Thompson,Small Business,Cardiff,Wales,UK,2025-01-19
+C0136,Hannah Smith,Family,Cambridge,Cambridgeshire,UK,2024-08-25
+C0137,Chloe Brown,Family,Glasgow,Scotland,UK,2025-01-23
+C0138,Daniel Young,Student,Glasgow,Scotland,UK,2024-11-30
+C0139,Noah Patel,Small Business,London,Greater London,UK,2024-07-01
+C0140,Yuki Wilson,Family,Liverpool,Merseyside,UK,2024-02-24
+C0141,Chloe Thompson,Family,Nottingham,Nottinghamshire,UK,2024-12-12
+C0142,Sofia Tanaka,Creator,Bristol,Bristol,UK,2025-03-14
+C0143,Ava Hall,Creator,Liverpool,Merseyside,UK,2024-03-09
+C0144,Isabella Walker,Student,Cambridge,Cambridgeshire,UK,2024-03-12
+C0145,Liam White,Young Professional,Edinburgh,Scotland,UK,2024-04-01
+C0146,Chloe Hall,Creator,London,Greater London,UK,2024-06-09
+C0147,Ethan Wang,Student,London,Greater London,UK,2024-04-04
+C0148,Sofia Young,Young Professional,Glasgow,Scotland,UK,2025-06-14
+C0149,Isabella Smith,Family,Cardiff,Wales,UK,2024-07-07
+C0150,Mia Wilson,Student,Glasgow,Scotland,UK,2025-02-07
+C0151,Leo Lee,Creator,Oxford,Oxfordshire,UK,2024-11-20
+C0152,Mia Hall,Creator,Nottingham,Nottinghamshire,UK,2024-12-21
+C0153,Hannah Tanaka,Creator,Cardiff,Wales,UK,2024-01-03
+C0154,Oliver Wang,Student,Oxford,Oxfordshire,UK,2024-11-15
+C0155,Mia Lee,Young Professional,Manchester,Greater Manchester,UK,2024-10-02
+C0156,Sofia King,Small Business,Glasgow,Scotland,UK,2024-10-10
+C0157,Noah Tanaka,Creator,Cardiff,Wales,UK,2024-01-03
+C0158,Nora Patel,Creator,Edinburgh,Scotland,UK,2025-03-13
+C0159,Leo Hall,Young Professional,Cardiff,Wales,UK,2025-05-25
+C0160,Ethan Rossi,Student,Newcastle,Tyne and Wear,UK,2024-06-26
+C0161,Emma Smith,Creator,Newcastle,Tyne and Wear,UK,2024-01-29
+C0162,Lucas Hall,Family,Edinburgh,Scotland,UK,2024-03-10
+C0163,Mia Smith,Small Business,Oxford,Oxfordshire,UK,2025-01-10
+C0164,Hannah Walker,Student,Newcastle,Tyne and Wear,UK,2024-07-08
+C0165,Lucas Tanaka,Family,Nottingham,Nottinghamshire,UK,2025-06-24
+C0166,Liam Jones,Family,Leeds,West Yorkshire,UK,2024-02-14
+C0167,Nora Tanaka,Young Professional,Cambridge,Cambridgeshire,UK,2024-03-09
+C0168,Oliver Taylor,Creator,Liverpool,Merseyside,UK,2025-02-03
+C0169,Hannah Jones,Family,Bristol,Bristol,UK,2025-06-10
+C0170,Amelia Thompson,Young Professional,London,Greater London,UK,2024-12-02
+C0171,Leo Rossi,Young Professional,Nottingham,Nottinghamshire,UK,2024-08-18
+C0172,Sofia Tanaka,Small Business,Glasgow,Scotland,UK,2024-06-30
+C0173,Ava White,Student,Leeds,West Yorkshire,UK,2025-03-22
+C0174,Daniel Brown,Student,Newcastle,Tyne and Wear,UK,2024-05-20
+C0175,Ava Wang,Young Professional,Glasgow,Scotland,UK,2025-04-14
+C0176,Liam Smith,Small Business,Liverpool,Merseyside,UK,2024-11-25
+C0177,Lucas Patel,Student,Cardiff,Wales,UK,2024-12-12
+C0178,Emma Wilson,Student,Birmingham,West Midlands,UK,2025-05-10
+C0179,Leo Walker,Small Business,Nottingham,Nottinghamshire,UK,2024-01-15
+C0180,Daniel Chen,Student,Glasgow,Scotland,UK,2024-09-24
+C0181,Leo Walker,Creator,London,Greater London,UK,2024-07-19
+C0182,Oliver Lewis,Small Business,Cardiff,Wales,UK,2025-06-03
+C0183,Chloe White,Small Business,Cardiff,Wales,UK,2024-02-09
+C0184,Isabella Wang,Young Professional,Cambridge,Cambridgeshire,UK,2024-04-24
+C0185,Lucas Patel,Creator,Bristol,Bristol,UK,2025-03-20
+C0186,Liam Lewis,Small Business,Manchester,Greater Manchester,UK,2024-02-27
+C0187,Liam Smith,Creator,Oxford,Oxfordshire,UK,2024-10-04
+C0188,Leo Hall,Student,Oxford,Oxfordshire,UK,2024-08-23
+C0189,Emma Thompson,Family,Oxford,Oxfordshire,UK,2024-10-03
+C0190,Ethan Wilson,Family,Nottingham,Nottinghamshire,UK,2024-03-20
+C0191,Leo Chen,Family,Liverpool,Merseyside,UK,2024-02-03
+C0192,Oscar King,Creator,Coventry,West Midlands,UK,2024-07-01
+C0193,Emma White,Young Professional,Bristol,Bristol,UK,2024-04-12
+C0194,Ava Hall,Young Professional,Glasgow,Scotland,UK,2025-01-27
+C0195,Oscar Walker,Family,Cardiff,Wales,UK,2024-09-23
+C0196,Hannah Thompson,Family,Nottingham,Nottinghamshire,UK,2024-07-17
+C0197,Daniel Taylor,Creator,Sheffield,South Yorkshire,UK,2024-01-06
+C0198,Nora White,Student,Edinburgh,Scotland,UK,2024-11-09
+C0199,Grace Hall,Creator,Glasgow,Scotland,UK,2024-12-05
+C0200,Emma Hall,Small Business,Sheffield,South Yorkshire,UK,2025-04-01
+C0201,Mia Martin,Family,London,Greater London,UK,2024-12-06
+C0202,Nora Thompson,Small Business,Coventry,West Midlands,UK,2025-06-17
+C0203,Leo Young,Small Business,Manchester,Greater Manchester,UK,2025-04-15
+C0204,Yuki King,Student,Manchester,Greater Manchester,UK,2024-12-27
+C0205,Ethan Jones,Creator,Cardiff,Wales,UK,2025-02-09
+C0206,Amelia Rossi,Student,Birmingham,West Midlands,UK,2024-07-03
+C0207,Ethan Walker,Small Business,Birmingham,West Midlands,UK,2025-04-23
+C0208,Yuki Lewis,Student,Newcastle,Tyne and Wear,UK,2025-02-14
+C0209,Hannah Chen,Small Business,Cambridge,Cambridgeshire,UK,2025-04-16
+C0210,Hannah Rossi,Creator,Newcastle,Tyne and Wear,UK,2024-02-16
+C0211,Kai Tanaka,Family,Manchester,Greater Manchester,UK,2024-07-14
+C0212,Hannah Rossi,Small Business,Sheffield,South Yorkshire,UK,2024-01-13
+C0213,Sofia Walker,Young Professional,Newcastle,Tyne and Wear,UK,2024-05-22
+C0214,Leo Garcia,Creator,Bristol,Bristol,UK,2024-08-20
+C0215,Hannah Patel,Family,Coventry,West Midlands,UK,2025-05-31
+C0216,Lucas Thompson,Student,Nottingham,Nottinghamshire,UK,2025-05-26
+C0217,Ava Lee,Creator,Sheffield,South Yorkshire,UK,2024-08-20
+C0218,Hannah Walker,Family,Coventry,West Midlands,UK,2024-11-08
+C0219,Nora Chen,Family,Liverpool,Merseyside,UK,2025-03-26
+C0220,Leo Chen,Creator,Newcastle,Tyne and Wear,UK,2024-03-08
+C0221,Noah Martin,Student,Liverpool,Merseyside,UK,2024-11-06
+C0222,Oliver Taylor,Small Business,Oxford,Oxfordshire,UK,2024-08-06
+C0223,Oliver Smith,Small Business,Edinburgh,Scotland,UK,2024-08-29
+C0224,Mia Martin,Young Professional,Leeds,West Yorkshire,UK,2024-06-27
+C0225,Chloe Brown,Young Professional,Sheffield,South Yorkshire,UK,2025-04-02
+C0226,Mia Garcia,Student,Cambridge,Cambridgeshire,UK,2025-03-08
+C0227,Lucas Hall,Young Professional,Birmingham,West Midlands,UK,2024-08-21
+C0228,Leo Tanaka,Creator,Nottingham,Nottinghamshire,UK,2025-05-14
+C0229,Hannah Smith,Student,Edinburgh,Scotland,UK,2024-07-12
+C0230,Leo Taylor,Family,Nottingham,Nottinghamshire,UK,2024-02-25
+C0231,Leo Rossi,Young Professional,Coventry,West Midlands,UK,2025-02-13
+C0232,Yuki Lee,Creator,Birmingham,West Midlands,UK,2025-01-10
+C0233,Oliver Lewis,Small Business,Sheffield,South Yorkshire,UK,2024-05-24
+C0234,Ava Wang,Creator,Oxford,Oxfordshire,UK,2024-07-20
+C0235,Amelia Lee,Young Professional,Liverpool,Merseyside,UK,2024-10-22
+C0236,Hannah Brown,Creator,Liverpool,Merseyside,UK,2024-09-06
+C0237,Liam Taylor,Young Professional,Nottingham,Nottinghamshire,UK,2024-08-13
+C0238,Grace Lee,Small Business,London,Greater London,UK,2024-08-09
+C0239,Chloe Taylor,Young Professional,Coventry,West Midlands,UK,2024-04-06
+C0240,Isabella Lewis,Creator,Glasgow,Scotland,UK,2024-01-13
+C0241,Liam Martin,Small Business,Edinburgh,Scotland,UK,2024-06-17
+C0242,Hannah King,Family,Birmingham,West Midlands,UK,2025-02-11
+C0243,Oliver Jones,Young Professional,Edinburgh,Scotland,UK,2024-11-08
+C0244,Noah Tanaka,Creator,Cambridge,Cambridgeshire,UK,2024-05-14
+C0245,Emma King,Young Professional,Sheffield,South Yorkshire,UK,2024-09-01
+C0246,Nora Martin,Young Professional,Cambridge,Cambridgeshire,UK,2024-02-26
+C0247,Grace Taylor,Student,Oxford,Oxfordshire,UK,2025-03-25
+C0248,Noah Chen,Creator,Leeds,West Yorkshire,UK,2024-08-21
+C0249,Grace Martin,Creator,Oxford,Oxfordshire,UK,2024-05-22
+C0250,Nora Martin,Creator,Cambridge,Cambridgeshire,UK,2025-04-09
+C0251,Emma Wilson,Family,Birmingham,West Midlands,UK,2024-10-05
+C0252,Grace Wilson,Family,London,Greater London,UK,2024-04-24
+C0253,Daniel King,Creator,Liverpool,Merseyside,UK,2024-04-04
+C0254,Liam Tanaka,Small Business,Bristol,Bristol,UK,2025-02-10
+C0255,Noah Smith,Creator,Nottingham,Nottinghamshire,UK,2024-07-29
+C0256,Nora Hall,Young Professional,Nottingham,Nottinghamshire,UK,2024-12-09
+C0257,Liam Thompson,Small Business,London,Greater London,UK,2024-11-07
+C0258,Lucas Garcia,Creator,Nottingham,Nottinghamshire,UK,2025-02-04
+C0259,Yuki Jones,Creator,Cambridge,Cambridgeshire,UK,2024-06-26
+C0260,Emma Wang,Young Professional,Cardiff,Wales,UK,2024-04-22
+C0261,Hannah Wang,Small Business,Oxford,Oxfordshire,UK,2025-01-13
+C0262,Amelia Lewis,Creator,Cambridge,Cambridgeshire,UK,2024-12-28
+C0263,Ethan Walker,Family,London,Greater London,UK,2024-12-11
+C0264,Leo Jones,Student,London,Greater London,UK,2025-06-21
+C0265,Chloe Garcia,Student,Newcastle,Tyne and Wear,UK,2025-01-01
+C0266,Ava White,Small Business,Newcastle,Tyne and Wear,UK,2024-06-28
+C0267,Ava Wang,Small Business,Newcastle,Tyne and Wear,UK,2024-04-02
+C0268,Hannah Taylor,Small Business,Birmingham,West Midlands,UK,2024-02-21
+C0269,Lucas Thompson,Student,Liverpool,Merseyside,UK,2024-05-29
+C0270,Oliver Young,Student,Cardiff,Wales,UK,2025-06-01
+C0271,Amelia Wilson,Family,Newcastle,Tyne and Wear,UK,2025-03-25
+C0272,Lucas Martin,Small Business,Coventry,West Midlands,UK,2024-02-29
+C0273,Lucas Garcia,Family,Edinburgh,Scotland,UK,2024-03-01
+C0274,Mia Lewis,Student,Leeds,West Yorkshire,UK,2024-05-20
+C0275,Amelia Brown,Young Professional,Coventry,West Midlands,UK,2024-08-09
+C0276,Amelia Tanaka,Young Professional,Nottingham,Nottinghamshire,UK,2024-07-15
+C0277,Emma Patel,Creator,Bristol,Bristol,UK,2024-06-20
+C0278,Leo Lewis,Young Professional,Manchester,Greater Manchester,UK,2024-11-05
+C0279,Oliver King,Creator,Bristol,Bristol,UK,2025-04-11
+C0280,Oliver Patel,Small Business,Leeds,West Yorkshire,UK,2024-01-04
+C0281,Grace Thompson,Young Professional,London,Greater London,UK,2025-06-06
+C0282,Noah Lee,Young Professional,Cambridge,Cambridgeshire,UK,2025-01-15
+C0283,Chloe Lee,Small Business,Coventry,West Midlands,UK,2024-08-23
+C0284,Nora Jones,Small Business,Cardiff,Wales,UK,2024-06-29
+C0285,Lucas Thompson,Family,Cambridge,Cambridgeshire,UK,2025-02-04
+C0286,Mia Wang,Family,Newcastle,Tyne and Wear,UK,2024-09-27
+C0287,Lucas Lee,Student,Birmingham,West Midlands,UK,2024-05-20
+C0288,Liam Brown,Creator,Liverpool,Merseyside,UK,2025-04-01
+C0289,Oliver Thompson,Family,Birmingham,West Midlands,UK,2024-12-05
+C0290,Chloe King,Student,London,Greater London,UK,2024-06-30
+C0291,Oscar Rossi,Family,Birmingham,West Midlands,UK,2024-06-24
+C0292,Ethan Brown,Family,Birmingham,West Midlands,UK,2025-05-14
+C0293,Liam Brown,Student,Birmingham,West Midlands,UK,2024-12-11
+C0294,Noah Garcia,Creator,Oxford,Oxfordshire,UK,2025-05-24
+C0295,Nora Young,Small Business,Cambridge,Cambridgeshire,UK,2025-06-10
+C0296,Oscar Lee,Small Business,Manchester,Greater Manchester,UK,2024-04-25
+C0297,Amelia Lewis,Student,Birmingham,West Midlands,UK,2025-04-04
+C0298,Amelia Walker,Student,Leeds,West Yorkshire,UK,2024-06-17
+C0299,Grace Walker,Young Professional,Birmingham,West Midlands,UK,2024-06-01
+C0300,Noah Martin,Small Business,Liverpool,Merseyside,UK,2025-06-04
+C0301,Chloe Rossi,Small Business,Cambridge,Cambridgeshire,UK,2024-05-09
+C0302,Nora Hall,Small Business,Cambridge,Cambridgeshire,UK,2024-11-28
+C0303,Oliver Wang,Young Professional,Birmingham,West Midlands,UK,2025-06-24
+C0304,Ava Martin,Young Professional,Newcastle,Tyne and Wear,UK,2025-06-22
+C0305,Chloe Garcia,Young Professional,Cambridge,Cambridgeshire,UK,2024-03-08
+C0306,Chloe Garcia,Family,Sheffield,South Yorkshire,UK,2024-06-27
+C0307,Amelia Jones,Young Professional,Liverpool,Merseyside,UK,2025-05-08
+C0308,Noah Smith,Small Business,Glasgow,Scotland,UK,2024-02-11
+C0309,Leo Martin,Creator,Manchester,Greater Manchester,UK,2024-04-12
+C0310,Ethan Jones,Creator,Bristol,Bristol,UK,2024-02-07
+C0311,Isabella Walker,Family,Cambridge,Cambridgeshire,UK,2025-03-03
+C0312,Mia Brown,Student,Edinburgh,Scotland,UK,2025-02-22
+C0313,Amelia Smith,Small Business,Liverpool,Merseyside,UK,2024-07-22
+C0314,Grace Lee,Creator,Edinburgh,Scotland,UK,2025-02-07
+C0315,Noah Lee,Family,Edinburgh,Scotland,UK,2024-06-10
+C0316,Grace Lewis,Young Professional,London,Greater London,UK,2024-03-17
+C0317,Daniel Thompson,Student,Glasgow,Scotland,UK,2024-03-26
+C0318,Isabella Patel,Student,Liverpool,Merseyside,UK,2024-02-26
+C0319,Hannah Wilson,Young Professional,Coventry,West Midlands,UK,2024-09-29
+C0320,Mia Jones,Family,Oxford,Oxfordshire,UK,2025-03-14
+C0321,Chloe Wilson,Small Business,Nottingham,Nottinghamshire,UK,2025-06-03
+C0322,Leo Taylor,Small Business,Coventry,West Midlands,UK,2025-02-13
+C0323,Ethan Walker,Young Professional,Liverpool,Merseyside,UK,2025-04-30
+C0324,Daniel Martin,Young Professional,Sheffield,South Yorkshire,UK,2024-06-04
+C0325,Grace Rossi,Young Professional,Leeds,West Yorkshire,UK,2025-02-02
+C0326,Mia Chen,Student,Oxford,Oxfordshire,UK,2024-04-30
+C0327,Daniel Lewis,Student,Sheffield,South Yorkshire,UK,2024-01-23
+C0328,Sofia Martin,Student,Edinburgh,Scotland,UK,2024-11-14
+C0329,Emma Taylor,Young Professional,Oxford,Oxfordshire,UK,2025-06-14
+C0330,Noah Walker,Young Professional,Oxford,Oxfordshire,UK,2024-12-15
+C0331,Lucas Patel,Small Business,Birmingham,West Midlands,UK,2024-05-13
+C0332,Lucas Jones,Student,Birmingham,West Midlands,UK,2024-09-12
+C0333,Lucas King,Family,Coventry,West Midlands,UK,2024-12-25
+C0334,Kai White,Student,Cardiff,Wales,UK,2024-03-26
+C0335,Oliver Patel,Creator,Oxford,Oxfordshire,UK,2025-05-12
+C0336,Ethan Hall,Young Professional,Newcastle,Tyne and Wear,UK,2025-05-12
+C0337,Leo Patel,Small Business,Sheffield,South Yorkshire,UK,2025-05-07
+C0338,Daniel Lee,Creator,Glasgow,Scotland,UK,2024-02-17
+C0339,Chloe Walker,Young Professional,Birmingham,West Midlands,UK,2024-09-12
+C0340,Hannah Walker,Small Business,Oxford,Oxfordshire,UK,2024-11-30
+C0341,Nora Brown,Creator,Newcastle,Tyne and Wear,UK,2024-07-13
+C0342,Emma Taylor,Family,Newcastle,Tyne and Wear,UK,2024-09-07
+C0343,Chloe Brown,Family,Leeds,West Yorkshire,UK,2025-05-19
+C0344,Noah Garcia,Creator,Cardiff,Wales,UK,2024-11-21
+C0345,Chloe Brown,Student,Sheffield,South Yorkshire,UK,2024-10-21
+C0346,Leo Lee,Small Business,Coventry,West Midlands,UK,2024-10-07
+C0347,Leo Young,Creator,Bristol,Bristol,UK,2024-12-07
+C0348,Chloe Wang,Small Business,London,Greater London,UK,2024-06-14
+C0349,Oscar Wang,Family,Edinburgh,Scotland,UK,2025-02-17
+C0350,Ethan Smith,Creator,Oxford,Oxfordshire,UK,2024-03-27
+C0351,Leo King,Young Professional,Birmingham,West Midlands,UK,2024-12-16
+C0352,Noah Chen,Family,Coventry,West Midlands,UK,2024-12-22
+C0353,Sofia Wilson,Small Business,Coventry,West Midlands,UK,2024-05-06
+C0354,Daniel Garcia,Creator,Edinburgh,Scotland,UK,2024-11-04
+C0355,Lucas Hall,Student,Nottingham,Nottinghamshire,UK,2025-04-02
+C0356,Emma Garcia,Student,Cardiff,Wales,UK,2024-01-20
+C0357,Ethan Patel,Small Business,Oxford,Oxfordshire,UK,2024-10-01
+C0358,Hannah Wilson,Small Business,Glasgow,Scotland,UK,2024-09-01
+C0359,Oliver Smith,Family,London,Greater London,UK,2025-01-14
+C0360,Grace Garcia,Student,Cardiff,Wales,UK,2024-03-06
+C0361,Liam White,Student,Oxford,Oxfordshire,UK,2024-09-08
+C0362,Nora Hall,Student,Oxford,Oxfordshire,UK,2024-10-28
+C0363,Ava Hall,Small Business,Manchester,Greater Manchester,UK,2024-05-20
+C0364,Liam Thompson,Family,Leeds,West Yorkshire,UK,2024-01-29
+C0365,Leo Thompson,Small Business,Newcastle,Tyne and Wear,UK,2024-07-17
+C0366,Leo Rossi,Young Professional,Liverpool,Merseyside,UK,2024-09-28
+C0367,Isabella King,Creator,Manchester,Greater Manchester,UK,2025-05-05
+C0368,Lucas Young,Student,Coventry,West Midlands,UK,2024-07-27
+C0369,Noah Smith,Creator,Sheffield,South Yorkshire,UK,2025-01-29
+C0370,Emma Wang,Creator,Sheffield,South Yorkshire,UK,2024-01-22
+C0371,Nora White,Creator,Cambridge,Cambridgeshire,UK,2025-03-13
+C0372,Daniel Patel,Creator,Bristol,Bristol,UK,2025-01-28
+C0373,Liam Rossi,Small Business,Newcastle,Tyne and Wear,UK,2024-02-04
+C0374,Kai Rossi,Family,Newcastle,Tyne and Wear,UK,2024-05-24
+C0375,Daniel Wang,Small Business,Leeds,West Yorkshire,UK,2024-04-10
+C0376,Leo Lewis,Creator,Manchester,Greater Manchester,UK,2024-03-08
+C0377,Ava Wang,Family,Oxford,Oxfordshire,UK,2025-01-22
+C0378,Chloe Brown,Creator,Cardiff,Wales,UK,2024-08-27
+C0379,Sofia Garcia,Family,Liverpool,Merseyside,UK,2025-03-07
+C0380,Lucas White,Creator,Bristol,Bristol,UK,2024-09-30
+C0381,Daniel Jones,Small Business,Edinburgh,Scotland,UK,2024-07-07
+C0382,Grace Martin,Family,Newcastle,Tyne and Wear,UK,2024-08-04
+C0383,Liam Thompson,Young Professional,Cambridge,Cambridgeshire,UK,2024-06-08
+C0384,Emma Martin,Young Professional,Nottingham,Nottinghamshire,UK,2025-02-25
+C0385,Grace Young,Small Business,London,Greater London,UK,2025-03-13
+C0386,Sofia Lewis,Young Professional,Newcastle,Tyne and Wear,UK,2025-01-30
+C0387,Grace Garcia,Family,Newcastle,Tyne and Wear,UK,2024-06-10
+C0388,Emma Rossi,Family,Sheffield,South Yorkshire,UK,2024-08-12
+C0389,Kai Garcia,Creator,Nottingham,Nottinghamshire,UK,2024-08-11
+C0390,Grace Smith,Family,Bristol,Bristol,UK,2024-04-25
+C0391,Yuki Brown,Student,Coventry,West Midlands,UK,2024-07-27
+C0392,Nora Lee,Small Business,Liverpool,Merseyside,UK,2024-11-09
+C0393,Oscar Brown,Young Professional,Coventry,West Midlands,UK,2025-05-04
+C0394,Yuki Thompson,Creator,Edinburgh,Scotland,UK,2024-03-29
+C0395,Oscar Garcia,Creator,Edinburgh,Scotland,UK,2024-07-05
+C0396,Leo Rossi,Student,Sheffield,South Yorkshire,UK,2024-03-18
+C0397,Grace Smith,Family,Leeds,West Yorkshire,UK,2024-11-26
+C0398,Ethan Tanaka,Student,Sheffield,South Yorkshire,UK,2025-01-14
+C0399,Nora Hall,Family,Newcastle,Tyne and Wear,UK,2024-07-10
+C0400,Grace Brown,Small Business,Cardiff,Wales,UK,2024-03-30
+C0401,Amelia Thompson,Student,Nottingham,Nottinghamshire,UK,2024-10-22
+C0402,Noah Garcia,Young Professional,Birmingham,West Midlands,UK,2024-02-18
+C0403,Hannah Lewis,Student,Glasgow,Scotland,UK,2025-06-03
+C0404,Isabella Young,Family,Leeds,West Yorkshire,UK,2024-12-24
+C0405,Lucas Jones,Young Professional,Manchester,Greater Manchester,UK,2024-09-24
+C0406,Lucas Rossi,Creator,Cardiff,Wales,UK,2024-12-09
+C0407,Lucas Taylor,Student,Leeds,West Yorkshire,UK,2024-01-13
+C0408,Oliver Lee,Small Business,Leeds,West Yorkshire,UK,2025-02-06
+C0409,Kai Walker,Small Business,Sheffield,South Yorkshire,UK,2024-07-05
+C0410,Liam Taylor,Creator,Sheffield,South Yorkshire,UK,2025-03-23
+C0411,Leo Patel,Family,London,Greater London,UK,2025-06-16
+C0412,Noah Young,Family,Edinburgh,Scotland,UK,2024-08-27
+C0413,Grace King,Creator,Birmingham,West Midlands,UK,2024-03-23
+C0414,Leo Thompson,Young Professional,Birmingham,West Midlands,UK,2025-01-14
+C0415,Leo King,Family,Cambridge,Cambridgeshire,UK,2024-03-10
+C0416,Hannah Tanaka,Family,Cardiff,Wales,UK,2025-03-21
+C0417,Oliver Martin,Family,Cambridge,Cambridgeshire,UK,2025-02-10
+C0418,Oliver Rossi,Young Professional,Sheffield,South Yorkshire,UK,2024-11-13
+C0419,Grace Tanaka,Creator,Sheffield,South Yorkshire,UK,2025-01-20
+C0420,Leo Brown,Small Business,Birmingham,West Midlands,UK,2024-04-14
+C0421,Liam Young,Student,Coventry,West Midlands,UK,2025-04-18
+C0422,Amelia Walker,Young Professional,Manchester,Greater Manchester,UK,2025-01-29
+C0423,Liam Hall,Student,Liverpool,Merseyside,UK,2024-02-29
+C0424,Hannah Brown,Small Business,Cardiff,Wales,UK,2024-09-24
+C0425,Grace Brown,Creator,Sheffield,South Yorkshire,UK,2024-02-27
+C0426,Noah Tanaka,Creator,Glasgow,Scotland,UK,2024-09-11
+C0427,Lucas Thompson,Family,Leeds,West Yorkshire,UK,2024-07-10
+C0428,Amelia Thompson,Family,Manchester,Greater Manchester,UK,2024-04-17
+C0429,Daniel Jones,Creator,Oxford,Oxfordshire,UK,2024-03-05
+C0430,Oliver Brown,Creator,Glasgow,Scotland,UK,2025-05-30
+C0431,Mia Brown,Creator,London,Greater London,UK,2025-01-30
+C0432,Hannah Young,Student,Leeds,West Yorkshire,UK,2024-06-09
+C0433,Kai Jones,Small Business,Oxford,Oxfordshire,UK,2024-01-14
+C0434,Noah Young,Small Business,London,Greater London,UK,2024-10-13
+C0435,Lucas Hall,Family,Edinburgh,Scotland,UK,2024-06-12
+C0436,Isabella Patel,Creator,Birmingham,West Midlands,UK,2024-04-17
+C0437,Kai Lewis,Family,Cambridge,Cambridgeshire,UK,2025-03-08
+C0438,Hannah White,Student,Birmingham,West Midlands,UK,2024-07-13
+C0439,Hannah Thompson,Student,Cardiff,Wales,UK,2024-09-28
+C0440,Kai Lewis,Small Business,Glasgow,Scotland,UK,2024-12-04
+C0441,Leo Lee,Creator,Cardiff,Wales,UK,2024-02-16
+C0442,Mia Garcia,Creator,Sheffield,South Yorkshire,UK,2025-04-18
+C0443,Liam Lee,Small Business,Liverpool,Merseyside,UK,2024-04-21
+C0444,Mia Brown,Young Professional,Oxford,Oxfordshire,UK,2025-03-25
+C0445,Hannah Chen,Family,Bristol,Bristol,UK,2025-04-18
+C0446,Chloe White,Young Professional,Bristol,Bristol,UK,2024-02-13
+C0447,Oscar King,Small Business,Leeds,West Yorkshire,UK,2025-05-05
+C0448,Leo Walker,Creator,Nottingham,Nottinghamshire,UK,2025-01-19
+C0449,Emma Jones,Small Business,Manchester,Greater Manchester,UK,2025-03-24
+C0450,Oliver Thompson,Young Professional,Leeds,West Yorkshire,UK,2025-04-17

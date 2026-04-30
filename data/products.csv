@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Wireless Mouse,Accessories,24.99,10.50
+P002,Mechanical Keyboard,Accessories,89.99,42.00
+P003,USB-C Hub,Accessories,39.99,18.00
+P004,Laptop Stand,Office,34.99,14.00
+P005,Noise Cancelling Headphones,Audio,149.99,78.00
+P006,Bluetooth Speaker,Audio,59.99,26.00
+P007,Webcam 1080p,Office,54.99,23.00
+P008,Portable SSD 1TB,Storage,119.99,64.00
+P009,Smart Desk Lamp,Office,44.99,19.50
+P010,Fitness Tracker,Wearables,79.99,35.00
+P011,Phone Tripod,Creator Gear,29.99,11.00
+P012,Ring Light,Creator Gear,49.99,21.00
+P013,Podcast Microphone,Audio,109.99,55.00
+P014,Monitor Arm,Office,69.99,31.00
+P015,Gaming Headset,Audio,84.99,38.00
+P016,External Hard Drive 2TB,Storage,74.99,39.00
+P017,Smart Notebook,Office,22.99,8.00
+P018,Portable Charger,Accessories,32.99,13.00
+P019,Ergonomic Chair Cushion,Office,39.99,15.00
+P020,Action Camera,Creator Gear,159.99,86.00
+P021,Wireless Earbuds,Audio,69.99,30.00
+P022,4K Capture Card,Creator Gear,129.99,70.00
+P023,Mini Projector,Office,189.99,105.00
+P024,Smart Watch,Wearables,169.99,88.00
+P025,Cable Organizer Kit,Accessories,14.99,4.50
